@@ -1,0 +1,13 @@
+.idea/
+.hvigor/
+.preview/
+.clang-format
+build/
+oh_modules/
+local.properties
+*.iml
+*.hap
+*.app
+*.p12
+*.p7b
+*.cer
